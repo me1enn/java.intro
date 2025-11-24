@@ -1,5 +1,5 @@
 
-void main() {
+void main(String[] args) {
 
 
     IO.println("Hello I love blender");
