@@ -18,14 +18,14 @@ public class calc2{
         Scanner scanner = new Scanner(System.in);
         while (true) {
             System.out.println("What is the operation? (+, plus | -, minus | *, multiply, | /, divide)");
-            String operation = scanner.next();
+            String arethmeticoperation = scanner.next();
 
             System.out.println("What is the first number?");
             int firstNumber = scanner.nextInt();
             System.out.println("What is the second number?");
             int secondNumber = scanner.nextInt();
 
-            evaluateOperation(operation, firstNumber, secondNumber);
+            evaluateOperation(arethmeticoperation, firstNumber, secondNumber);
 
             if (wannaStop(scanner)) break;
         }
