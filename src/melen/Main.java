@@ -2,7 +2,7 @@
 void main() {
 
 
-    IO.println(String.format("Hello I love blender"));
+    IO.println("Hello I love blender");
 
     for (int i = 1; i <= 5; i++) {
         int g;
